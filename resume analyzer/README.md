@@ -1,6 +1,6 @@
-# Vyrapath
+# Resume Analyzer
 
-Vyrapath is a modern career-growth website built with React, TypeScript, Vite, and Tailwind CSS. It showcases professional services such as resume building, LinkedIn optimization, portfolio development, certification guidance, and job application support.
+Resume Analyzer is a modern career-growth website built with React, TypeScript, Vite, and Tailwind CSS. It showcases professional services such as resume building, LinkedIn optimization, portfolio development, certification guidance, and job application support.
 
 ## Features
 
